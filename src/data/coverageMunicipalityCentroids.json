@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-09-18T16:42:50.263Z",
+  "lastUpdated": "2026-12-02T18:49:35.213Z",
   "points": [
     {
       "municipio": "Azcapotzalco",
@@ -666,6 +666,30 @@
       "estado": "Baja California",
       "lat": 32.5364775,
       "lng": -117.0371232
+    },
+    {
+      "municipio": "Calimaya",
+      "estado": "México",
+      "lat": 19.1655198,
+      "lng": -99.6432752
+    },
+    {
+      "municipio": "Chapultepec",
+      "estado": "México",
+      "lat": 19.2065059,
+      "lng": -99.550454
+    },
+    {
+      "municipio": "Mexicaltzingo",
+      "estado": "México",
+      "lat": 19.2112398,
+      "lng": -99.5840957
+    },
+    {
+      "municipio": "San Antonio la Isla",
+      "estado": "México",
+      "lat": 19.1688773,
+      "lng": -99.5512835
     }
   ]
 }
