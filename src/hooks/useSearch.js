@@ -7,6 +7,7 @@ import { pointInMunicipality } from '../lib/municipalityContains.js'
 import { checkPIC } from '../utils/api.js'
 import { radarRevenue, actualFeeForPlan } from '../data/protectionPlans.js'
 import { PENDING_CONFIRMATION, isPendingConfirmation } from '../data/pendingMunicipalities.js'
+import { isRedZoneCp } from '../data/redZoneCps.js'
 
 const CP_REGEX = /^\d{5}$/
 
@@ -253,6 +254,13 @@ export function useSearch() {
           lat,
           lng,
         })
+        return
+      }
+
+      // 0b. CPs catalogados como zona de peligro (src/data/redZoneCps.js): sin servicio aunque el Sheet
+      //     o su bloque de 10 los traigan.
+      if (isRedZoneCp(cp)) {
+        setResult({ hasCoverage: false, nearCoverage: false, redZone: true, firmaFisicaRadar: null, cp, municipio: geocodedAdminMunicipio || geocodedMunicipio, estado: geocodedEstado, lat, lng })
         return
       }
 
